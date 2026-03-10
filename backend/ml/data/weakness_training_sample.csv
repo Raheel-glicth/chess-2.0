@@ -1,0 +1,11 @@
+opening_blunders,middlegame_blunders,endgame_blunders,opening_mistakes,middlegame_mistakes,endgame_mistakes,opening_inaccuracies,middlegame_inaccuracies,endgame_inaccuracies,opening_score,middlegame_score,endgame_score,pattern_label
+5,2,1,7,4,2,9,4,2,52,66,72,opening-instability
+4,3,1,6,5,2,8,5,3,57,63,70,opening-instability
+6,2,2,8,4,3,10,4,3,50,64,68,opening-instability
+1,6,2,2,9,4,3,11,5,78,48,69,middlegame-tactics
+1,5,3,2,8,5,3,10,6,80,53,66,middlegame-tactics
+2,6,2,3,9,4,4,12,5,75,50,67,middlegame-tactics
+1,2,7,2,3,10,2,4,12,81,72,49,endgame-technique
+1,3,6,2,4,9,2,4,11,79,69,52,endgame-technique
+2,2,8,3,3,10,3,5,12,76,70,47,endgame-technique
+

@@ -1,0 +1,2 @@
+"""ChatChess backend package."""
+
